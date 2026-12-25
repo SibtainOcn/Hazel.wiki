@@ -100,7 +100,7 @@ Sources: lrc.red, LRCLIB, KuGou and Genius are on by default; NetEase, lyrics.ov
 - [Official Website](https://sibtainocn.github.io/Hazel/hazel/)
 - [Latest Release](https://github.com/SibtainOcn/Hazel/releases/latest)
 - [Build Instructions](https://github.com/SibtainOcn/Hazel/blob/main/CONTRIBUTING.md#building) - How to build Hazel from source
-- [Contributing](https://github.com/SibtainOcn/Hazel/blob/main/CONTRIBUTING.md) - Issues, translations and pull requests
+- [Contributing](https://github.com/SibtainOcn/Hazel/blob/main/CONTRIBUTING.md) - Issues and building
 - [Code of Conduct](https://github.com/SibtainOcn/Hazel/blob/main/CODE_OF_CONDUCT.md) - Community rules
 - [Security Policy](https://github.com/SibtainOcn/Hazel/blob/main/SECURITY.md) - Report vulnerabilities privately
 - [Changelog (repo)](https://github.com/SibtainOcn/Hazel/blob/main/CHANGELOG.md) - Developer-facing change history
