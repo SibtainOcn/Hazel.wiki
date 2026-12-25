@@ -1,8 +1,10 @@
 **[🏠 Home](Home)**
-- [Where each link goes](Home#-where-each-link-goes)
-- [Your downloads](Home#%EF%B8%8F-your-downloads)
-- [Captions and subtitles](Home#-captions-and-subtitles)
+- [Share menu](Home#-share-menu)
+- [Download and install](Home#%EF%B8%8F-download--install)
+- [Search and captions](Home#-search-and-captions)
+- [Hazel Studio](Home#%EF%B8%8F-hazel-studio)
 - [Lyrics](Home#-lyrics)
+- [Your downloads](Home#%EF%B8%8F-your-downloads)
 - [Updating Hazel](Home#%EF%B8%8F-updating-hazel)
 
 **🚀 Getting started**
@@ -24,7 +26,9 @@
 - [Keeping Hazel working](https://sibtainocn.github.io/Hazel/hazel/guide.html#updates)
 - [Incognito](https://sibtainocn.github.io/Hazel/hazel/guide.html#privacy)
 - [Use a proxy](https://sibtainocn.github.io/Hazel/hazel/guide.html#proxy)
+- [Hazel Studio](https://sibtainocn.github.io/Hazel/hazel/guide.html#studio)
 - [Convert and trim](https://sibtainocn.github.io/Hazel/hazel/guide.html#convert)
+- [Clean metadata](https://sibtainocn.github.io/Hazel/hazel/guide.html#clean)
 - [Backup and tidying up](https://sibtainocn.github.io/Hazel/hazel/guide.html#backup)
 
 **❓ FAQ**
